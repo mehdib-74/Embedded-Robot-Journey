@@ -12,7 +12,7 @@ Welcome to my daily learning and project log. My goal is to master Embedded Syst
 - **Core Concept:** Understood why `delay()` is a blocking anti-platform in real-time robotics and learned how to implement non-blocking timing using `millis()`.
 - **Hardware / Target:** ESP32 Microcontroller
 - **Simulation Environment:** Wokwi
-- **Live Simulation Link:** [لینک پروژه‌ات در Wokwi را اینجا کپی کن]
+- **Live Simulation Link:** [https://wokwi.com/projects/483189318433646593]
 - **Key Takeaway:** The CPU must remain completely unblocked to handle concurrent tasks (such as sensor reading, communication, and motor control simultaneously).
 
 #### 💻 Tested Code:
